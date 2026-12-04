@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.meta
+
+# Generated from the game data, see README
+BuildStaging/
+*.json
+
+# Unity
+Library/
+Temp/
+Obj/
+Logs/
+*.dll
+*.apk
